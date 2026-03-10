@@ -3,7 +3,6 @@
 # End-to-End Autonomous Driving CNN with Explainable AI (Grad-CAM)
 
 ![AI Driving Heatmap](ai_driving_heatmap.gif) 
-*(Note: Upload your .gif to the repo and make sure the filename matches the one in this bracket!)*
 
 ## 📌 The Problem: The "Black Box" of Autonomous Vehicles
 Deep learning models are notoriously difficult to interpret. If an autonomous vehicle suddenly turns the steering wheel 48 degrees to the right, safety engineers and regulators need to know **why**. We cannot blindly trust a black-box neural network with human lives; we need mathematical proof that the AI is making decisions based on the actual rules of the road, not random background noise.
